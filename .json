@@ -3,7 +3,7 @@
   "name": "unbound",
   "root": "/unbound",
   "semver": {
-    "version": "1.26.2"
+    "version": "1.26.3"
   },
   "readme": {
     "description": "Run unbound rootless and distroless.",
