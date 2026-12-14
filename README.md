@@ -23,17 +23,9 @@ Unbound is a validating, recursive, caching DNS resolver. It is designed to be f
 >* ... this image runs read-only
 >* ... this image is automatically scanned for CVEs before and after publishing
 >* ... this image is created via a secure and pinned CI/CD process
->* ... this image is very small
 >* ... this image supports [inline configs](https://github.com/11notes/RTFM/blob/master/linux/container/image/11notes/inline-config.md)
 
 If you value security, simplicity and optimizations to the extreme, then this image might be for you.
-
-# COMPARISON 🏁
-Below you find a comparison between this image and the most used or original one.
-
-| **image** | **size on disk** | **init default as** | **[distroless](https://github.com/11notes/RTFM/blob/main/linux/container/image/distroless.md)** | supported architectures
-| ---: | ---: | :---: | :---: | :---: |
-| 11notes/unbound | 18MB | 1000:1000 | ✅ | amd64, arm64, armv7 |
 
 # DEFAULT CONFIG 📑
 ```yaml
@@ -245,4 +237,4 @@ docker pull quay.io/11notes/unbound:1.26.3
 # ElevenNotes™️
 This image is provided to you at your own risk. Always make backups before updating an image to a different version. Check the [releases](https://github.com/11notes/docker-unbound/releases) for breaking changes. If you have any problems with using this image simply raise an [issue](https://github.com/11notes/docker-unbound/issues), thanks. If you have a question or inputs please create a new [discussion](https://github.com/11notes/docker-unbound/discussions) instead of an issue. You can find all my other repositories on [github](https://github.com/11notes?tab=repositories).
 
-*created 11.12.2026, 06:11:24 (CET)*
+*created 14.12.2026, 15:17:41 (CET)*
